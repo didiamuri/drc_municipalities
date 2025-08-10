@@ -1,0 +1,1865 @@
+[{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf38"
+  },
+  "_ref": "006",
+  "nom": "Bahamas",
+  "code": "+1242",
+  "flag": "https://www.countryflags.io/BS/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf3e"
+  },
+  "_ref": "012",
+  "nom": "Belize",
+  "code": "+501",
+  "flag": "https://www.countryflags.io/BZ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf3c"
+  },
+  "_ref": "010",
+  "nom": "Belarus",
+  "code": "+375",
+  "flag": "https://www.countryflags.io/BY/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf34"
+  },
+  "_ref": "002",
+  "nom": "Ascension Island",
+  "code": "+247",
+  "flag": "https://www.countryflags.io/AC/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf56"
+  },
+  "_ref": "036",
+  "nom": "Colombia",
+  "code": "+57",
+  "flag": "https://www.countryflags.io/CO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf59"
+  },
+  "_ref": "039",
+  "nom": "Cook Islands",
+  "code": "+682",
+  "flag": "https://www.countryflags.io/CK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf67"
+  },
+  "_ref": "053",
+  "nom": "Eritrea",
+  "code": "+291",
+  "flag": "https://www.countryflags.io/ER/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf73"
+  },
+  "_ref": "065",
+  "nom": "Gambia",
+  "code": "+220",
+  "flag": "https://www.countryflags.io/GM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf81"
+  },
+  "_ref": "079",
+  "nom": "Guyana",
+  "code": "+592",
+  "flag": "https://www.countryflags.io/GY/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa8"
+  },
+  "_ref": "118",
+  "nom": "Malawi",
+  "code": "+265",
+  "flag": "https://www.countryflags.io/MW/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb4"
+  },
+  "_ref": "130",
+  "nom": "Moldova",
+  "code": "+373",
+  "flag": "https://www.countryflags.io/MD/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfba"
+  },
+  "_ref": "136",
+  "nom": "Mozambique",
+  "code": "+258",
+  "flag": "https://www.countryflags.io/MZ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc8"
+  },
+  "_ref": "150",
+  "nom": "North Macedonia",
+  "code": "+389",
+  "flag": "https://www.countryflags.io/MK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd9"
+  },
+  "_ref": "167",
+  "nom": "Reunion",
+  "code": "+262",
+  "flag": "https://www.countryflags.io/RE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfda"
+  },
+  "_ref": "168",
+  "nom": "Romania",
+  "code": "+40",
+  "flag": "https://www.countryflags.io/RO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfea"
+  },
+  "_ref": "184",
+  "nom": "Seychelles",
+  "code": "+248",
+  "flag": "https://www.countryflags.io/SC/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff4"
+  },
+  "_ref": "194",
+  "nom": "South Sudan",
+  "code": "+211",
+  "flag": "https://www.countryflags.io/SS/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe003"
+  },
+  "_ref": "209",
+  "nom": "Tokelau",
+  "code": "+690",
+  "flag": "https://www.countryflags.io/TK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe00a"
+  },
+  "_ref": "216",
+  "nom": "Tuvalu",
+  "code": "+688",
+  "flag": "https://www.countryflags.io/TV/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe010"
+  },
+  "_ref": "222",
+  "nom": "Uruguay",
+  "code": "+598",
+  "flag": "https://www.countryflags.io/UY/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe018"
+  },
+  "_ref": "230",
+  "nom": "Yemen",
+  "code": "+967",
+  "flag": "https://www.countryflags.io/YE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf3f"
+  },
+  "_ref": "013",
+  "nom": "Benin",
+  "code": "+229",
+  "flag": "https://www.countryflags.io/BJ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf5a"
+  },
+  "_ref": "040",
+  "nom": "Costa Rica",
+  "code": "+506",
+  "flag": "https://www.countryflags.io/CR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf68"
+  },
+  "_ref": "054",
+  "nom": "Estonia",
+  "code": "+372",
+  "flag": "https://www.countryflags.io/EE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf6f"
+  },
+  "_ref": "061",
+  "nom": "France",
+  "code": "+33",
+  "flag": "https://www.countryflags.io/FR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf72"
+  },
+  "_ref": "064",
+  "nom": "Gabon",
+  "code": "+241",
+  "flag": "https://www.countryflags.io/GA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf77"
+  },
+  "_ref": "069",
+  "nom": "Gibraltar",
+  "code": "+350",
+  "flag": "https://www.countryflags.io/GI/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf7e"
+  },
+  "_ref": "076",
+  "nom": "Guernsey",
+  "code": "+44",
+  "flag": "https://www.countryflags.io/GG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf8c"
+  },
+  "_ref": "090",
+  "nom": "Ireland",
+  "code": "+353",
+  "flag": "https://www.countryflags.io/IE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf9b"
+  },
+  "_ref": "105",
+  "nom": "Kuwait",
+  "code": "+965",
+  "flag": "https://www.countryflags.io/KW/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa6"
+  },
+  "_ref": "116",
+  "nom": "Macau",
+  "code": "+853",
+  "flag": "https://www.countryflags.io/MO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfbc"
+  },
+  "_ref": "138",
+  "nom": "Namibia",
+  "code": "+264",
+  "flag": "https://www.countryflags.io/NA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc3"
+  },
+  "_ref": "145",
+  "nom": "Nicaragua",
+  "code": "+505",
+  "flag": "https://www.countryflags.io/NI/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfca"
+  },
+  "_ref": "152",
+  "nom": "Norway",
+  "code": "+47",
+  "flag": "https://www.countryflags.io/NO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe6"
+  },
+  "_ref": "180",
+  "nom": "Sao Tome and Principe",
+  "code": "+239",
+  "flag": "https://www.countryflags.io/ST/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe00d"
+  },
+  "_ref": "219",
+  "nom": "United Arab Emirates",
+  "code": "+971",
+  "flag": "https://www.countryflags.io/AE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf40"
+  },
+  "_ref": "014",
+  "nom": "Bermuda",
+  "code": "+1441",
+  "flag": "https://www.countryflags.io/BM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf41"
+  },
+  "_ref": "015",
+  "nom": "Bhutan",
+  "code": "+975",
+  "flag": "https://www.countryflags.io/BT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf4d"
+  },
+  "_ref": "027",
+  "nom": "Canada",
+  "code": "+1",
+  "flag": "https://www.countryflags.io/CA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf5b"
+  },
+  "_ref": "041",
+  "nom": "Croatia",
+  "code": "+385",
+  "flag": "https://www.countryflags.io/HR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf5d"
+  },
+  "_ref": "043",
+  "nom": "Czech Republic",
+  "code": "+420",
+  "flag": "https://www.countryflags.io/CZ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf61"
+  },
+  "_ref": "047",
+  "nom": "Dominica",
+  "code": "+1767",
+  "flag": "https://www.countryflags.io/DM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf62"
+  },
+  "_ref": "048",
+  "nom": "Dominican Republic",
+  "code": "+1849",
+  "flag": "https://www.countryflags.io/DO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf82"
+  },
+  "_ref": "080",
+  "nom": "Haiti",
+  "code": "+509",
+  "flag": "https://www.countryflags.io/HT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf96"
+  },
+  "_ref": "100",
+  "nom": "Kenya",
+  "code": "+254",
+  "flag": "https://www.countryflags.io/KE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf99"
+  },
+  "_ref": "103",
+  "nom": "Korea, Republic of South Korea",
+  "code": "+82",
+  "flag": "https://www.countryflags.io/KR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf9a"
+  },
+  "_ref": "104",
+  "nom": "Kosovo",
+  "code": "+383",
+  "flag": "https://www.countryflags.io/XK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa4"
+  },
+  "_ref": "114",
+  "nom": "Lithuania",
+  "code": "+370",
+  "flag": "https://www.countryflags.io/LT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfaf"
+  },
+  "_ref": "125",
+  "nom": "Mauritania",
+  "code": "+222",
+  "flag": "https://www.countryflags.io/MR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb0"
+  },
+  "_ref": "126",
+  "nom": "Mauritius",
+  "code": "+230",
+  "flag": "https://www.countryflags.io/MU/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb2"
+  },
+  "_ref": "128",
+  "nom": "Mexico",
+  "code": "+52",
+  "flag": "https://www.countryflags.io/MX/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd2"
+  },
+  "_ref": "160",
+  "nom": "Peru",
+  "code": "+51",
+  "flag": "https://www.countryflags.io/PE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfde"
+  },
+  "_ref": "172",
+  "nom": "Saint Helena, Ascension and Tristan Da Cunha",
+  "code": "+290",
+  "flag": "https://www.countryflags.io/SH/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe8"
+  },
+  "_ref": "182",
+  "nom": "Senegal",
+  "code": "+221",
+  "flag": "https://www.countryflags.io/SN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfef"
+  },
+  "_ref": "189",
+  "nom": "Slovenia",
+  "code": "+386",
+  "flag": "https://www.countryflags.io/SI/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff5"
+  },
+  "_ref": "195",
+  "nom": "Spain",
+  "code": "+34",
+  "flag": "https://www.countryflags.io/ES/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdffa"
+  },
+  "_ref": "200",
+  "nom": "Sweden",
+  "code": "+46",
+  "flag": "https://www.countryflags.io/SE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf3a"
+  },
+  "_ref": "008",
+  "nom": "Bangladesh",
+  "code": "+880",
+  "flag": "https://www.countryflags.io/BD/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf46"
+  },
+  "_ref": "020",
+  "nom": "British Indian Ocean Territory",
+  "code": "+246",
+  "flag": "https://www.countryflags.io/IO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf60"
+  },
+  "_ref": "046",
+  "nom": "Djibouti",
+  "code": "+253",
+  "flag": "https://www.countryflags.io/DJ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf64"
+  },
+  "_ref": "050",
+  "nom": "Egypt",
+  "code": "+20",
+  "flag": "https://www.countryflags.io/EG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf78"
+  },
+  "_ref": "070",
+  "nom": "Greece",
+  "code": "+30",
+  "flag": "https://www.countryflags.io/GR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf84"
+  },
+  "_ref": "082",
+  "nom": "Honduras",
+  "code": "+504",
+  "flag": "https://www.countryflags.io/HN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf89"
+  },
+  "_ref": "087",
+  "nom": "Indonesia",
+  "code": "+62",
+  "flag": "https://www.countryflags.io/ID/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa3"
+  },
+  "_ref": "113",
+  "nom": "Liechtenstein",
+  "code": "+423",
+  "flag": "https://www.countryflags.io/LI/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfcc"
+  },
+  "_ref": "154",
+  "nom": "Pakistan",
+  "code": "+92",
+  "flag": "https://www.countryflags.io/PK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd7"
+  },
+  "_ref": "165",
+  "nom": "Puerto Rico",
+  "code": "+1939",
+  "flag": "https://www.countryflags.io/PR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff1"
+  },
+  "_ref": "191",
+  "nom": "Somalia",
+  "code": "+252",
+  "flag": "https://www.countryflags.io/SO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff2"
+  },
+  "_ref": "192",
+  "nom": "South Africa",
+  "code": "+27",
+  "flag": "https://www.countryflags.io/ZA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe008"
+  },
+  "_ref": "214",
+  "nom": "Turkmenistan",
+  "code": "+993",
+  "flag": "https://www.countryflags.io/TM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe00c"
+  },
+  "_ref": "218",
+  "nom": "Ukraine",
+  "code": "+380",
+  "flag": "https://www.countryflags.io/UA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe014"
+  },
+  "_ref": "226",
+  "nom": "Vietnam",
+  "code": "+84",
+  "flag": "https://www.countryflags.io/VN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe017"
+  },
+  "_ref": "229",
+  "nom": "Wallis and Futuna",
+  "code": "+681",
+  "flag": "https://www.countryflags.io/WF/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe01b"
+  },
+  "_ref": "233",
+  "nom": "Cuba",
+  "code": "+53",
+  "flag": "https://www.countryflags.io/CU/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf47"
+  },
+  "_ref": "021",
+  "nom": "Brunei Darussalam",
+  "code": "+673",
+  "flag": "https://www.countryflags.io/BN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf58"
+  },
+  "_ref": "038",
+  "nom": "Congo",
+  "code": "+242",
+  "flag": "https://www.countryflags.io/CG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf65"
+  },
+  "_ref": "051",
+  "nom": "El Salvador",
+  "code": "+503",
+  "flag": "https://www.countryflags.io/SV/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf6c"
+  },
+  "_ref": "058",
+  "nom": "Faroe Islands",
+  "code": "+298",
+  "flag": "https://www.countryflags.io/FO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf75"
+  },
+  "_ref": "067",
+  "nom": "Germany",
+  "code": "+49",
+  "flag": "https://www.countryflags.io/DE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf83"
+  },
+  "_ref": "081",
+  "nom": "Holy See (Vatican City State)",
+  "code": "+379",
+  "flag": "https://www.countryflags.io/VA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf91"
+  },
+  "_ref": "095",
+  "nom": "Jamaica",
+  "code": "+1876",
+  "flag": "https://www.countryflags.io/JM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf95"
+  },
+  "_ref": "099",
+  "nom": "Kazakhstan",
+  "code": "+77",
+  "flag": "https://www.countryflags.io/KZ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf9c"
+  },
+  "_ref": "106",
+  "nom": "Kyrgyzstan",
+  "code": "+996",
+  "flag": "https://www.countryflags.io/KG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb7"
+  },
+  "_ref": "133",
+  "nom": "Montenegro",
+  "code": "+382",
+  "flag": "https://www.countryflags.io/ME/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb9"
+  },
+  "_ref": "135",
+  "nom": "Morocco",
+  "code": "+212",
+  "flag": "https://www.countryflags.io/MA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfbb"
+  },
+  "_ref": "137",
+  "nom": "Myanmar",
+  "code": "+95",
+  "flag": "https://www.countryflags.io/MM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfbe"
+  },
+  "_ref": "140",
+  "nom": "Nepal",
+  "code": "+977",
+  "flag": "https://www.countryflags.io/NP/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd3"
+  },
+  "_ref": "161",
+  "nom": "Philippines",
+  "code": "+63",
+  "flag": "https://www.countryflags.io/PH/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd5"
+  },
+  "_ref": "163",
+  "nom": "Poland",
+  "code": "+48",
+  "flag": "https://www.countryflags.io/PL/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfdb"
+  },
+  "_ref": "169",
+  "nom": "Russia",
+  "code": "+7",
+  "flag": "https://www.countryflags.io/RU/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe0"
+  },
+  "_ref": "174",
+  "nom": "Saint Lucia",
+  "code": "+1758",
+  "flag": "https://www.countryflags.io/LC/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe1"
+  },
+  "_ref": "175",
+  "nom": "Saint Martin",
+  "code": "+590",
+  "flag": "https://www.countryflags.io/MF/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe2"
+  },
+  "_ref": "176",
+  "nom": "Saint Pierre and Miquelon",
+  "code": "+508",
+  "flag": "https://www.countryflags.io/PM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff6"
+  },
+  "_ref": "196",
+  "nom": "Sri Lanka",
+  "code": "+94",
+  "flag": "https://www.countryflags.io/LK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff9"
+  },
+  "_ref": "199",
+  "nom": "Svalbard and Jan Mayen",
+  "code": "+47",
+  "flag": "https://www.countryflags.io/SJ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf4f"
+  },
+  "_ref": "029",
+  "nom": "Cayman Islands",
+  "code": "+1345",
+  "flag": "https://www.countryflags.io/KY/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf4a"
+  },
+  "_ref": "024",
+  "nom": "Burundi",
+  "code": "+257",
+  "flag": "https://www.countryflags.io/BI/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf50"
+  },
+  "_ref": "030",
+  "nom": "Central African Republic",
+  "code": "+236",
+  "flag": "https://www.countryflags.io/CF/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf5c"
+  },
+  "_ref": "042",
+  "nom": "Cyprus",
+  "code": "+357",
+  "flag": "https://www.countryflags.io/CY/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf74"
+  },
+  "_ref": "066",
+  "nom": "Georgia",
+  "code": "+995",
+  "flag": "https://www.countryflags.io/GE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf97"
+  },
+  "_ref": "101",
+  "nom": "Kiribati",
+  "code": "+686",
+  "flag": "https://www.countryflags.io/KI/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfbd"
+  },
+  "_ref": "139",
+  "nom": "Nauru",
+  "code": "+674",
+  "flag": "https://www.countryflags.io/NR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc5"
+  },
+  "_ref": "147",
+  "nom": "Nigeria",
+  "code": "+234",
+  "flag": "https://www.countryflags.io/NG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff7"
+  },
+  "_ref": "197",
+  "nom": "Sudan",
+  "code": "+249",
+  "flag": "https://www.countryflags.io/SD/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdffb"
+  },
+  "_ref": "201",
+  "nom": "Switzerland",
+  "code": "+41",
+  "flag": "https://www.countryflags.io/CH/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf7b"
+  },
+  "_ref": "073",
+  "nom": "Guadeloupe",
+  "code": "+590",
+  "flag": "https://www.countryflags.io/GP/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf8d"
+  },
+  "_ref": "091",
+  "nom": "Isle of Man",
+  "code": "+44",
+  "flag": "https://www.countryflags.io/IM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfad"
+  },
+  "_ref": "123",
+  "nom": "Marshall Islands",
+  "code": "+692",
+  "flag": "https://www.countryflags.io/MH/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfae"
+  },
+  "_ref": "124",
+  "nom": "Martinique",
+  "code": "+596",
+  "flag": "https://www.countryflags.io/MQ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd0"
+  },
+  "_ref": "158",
+  "nom": "Papua New Guinea",
+  "code": "+675",
+  "flag": "https://www.countryflags.io/PG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe004"
+  },
+  "_ref": "210",
+  "nom": "Tonga",
+  "code": "+676",
+  "flag": "https://www.countryflags.io/TO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf52"
+  },
+  "_ref": "032",
+  "nom": "Chile",
+  "code": "+56",
+  "flag": "https://www.countryflags.io/CL/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf54"
+  },
+  "_ref": "034",
+  "nom": "Christmas Island",
+  "code": "+61",
+  "flag": "https://www.countryflags.io/CX/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf6a"
+  },
+  "_ref": "056",
+  "nom": "Ethiopia",
+  "code": "+251",
+  "flag": "https://www.countryflags.io/ET/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf70"
+  },
+  "_ref": "062",
+  "nom": "French Guiana",
+  "code": "+594",
+  "flag": "https://www.countryflags.io/GF/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf87"
+  },
+  "_ref": "085",
+  "nom": "Iceland",
+  "code": "+354",
+  "flag": "https://www.countryflags.io/IS/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf8a"
+  },
+  "_ref": "088",
+  "nom": "Iran",
+  "code": "+98",
+  "flag": "https://www.countryflags.io/IR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf93"
+  },
+  "_ref": "097",
+  "nom": "Jersey",
+  "code": "+44",
+  "flag": "https://www.countryflags.io/JE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf9e"
+  },
+  "_ref": "108",
+  "nom": "Latvia",
+  "code": "+371",
+  "flag": "https://www.countryflags.io/LV/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb8"
+  },
+  "_ref": "134",
+  "nom": "Montserrat",
+  "code": "+1664",
+  "flag": "https://www.countryflags.io/MS/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc7"
+  },
+  "_ref": "149",
+  "nom": "Norfolk Island",
+  "code": "+672",
+  "flag": "https://www.countryflags.io/NF/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfed"
+  },
+  "_ref": "187",
+  "nom": "Sint Maarten",
+  "code": "+1721",
+  "flag": "https://www.countryflags.io/SX/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe006"
+  },
+  "_ref": "212",
+  "nom": "Tunisia",
+  "code": "+216",
+  "flag": "https://www.countryflags.io/TN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe015"
+  },
+  "_ref": "227",
+  "nom": "Virgin Islands, British",
+  "code": "+1284",
+  "flag": "https://www.countryflags.io/VG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf42"
+  },
+  "_ref": "016",
+  "nom": "Bolivia",
+  "code": "+591",
+  "flag": "https://www.countryflags.io/BO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf3b"
+  },
+  "_ref": "009",
+  "nom": "Barbados",
+  "code": "+1246",
+  "flag": "https://www.countryflags.io/BB/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf4e"
+  },
+  "_ref": "028",
+  "nom": "Cape Verde",
+  "code": "+238",
+  "flag": "https://www.countryflags.io/CV/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf6b"
+  },
+  "_ref": "057",
+  "nom": "Falkland Islands (Malvinas)",
+  "code": "+500",
+  "flag": "https://www.countryflags.io/FK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf6e"
+  },
+  "_ref": "060",
+  "nom": "Finland",
+  "code": "+358",
+  "flag": "https://www.countryflags.io/FI/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf7a"
+  },
+  "_ref": "072",
+  "nom": "Grenada",
+  "code": "+1473",
+  "flag": "https://www.countryflags.io/GD/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf7f"
+  },
+  "_ref": "077",
+  "nom": "Guinea",
+  "code": "+224",
+  "flag": "https://www.countryflags.io/GN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf90"
+  },
+  "_ref": "094",
+  "nom": "Ivory Coast / Cote d'Ivoire",
+  "code": "+225",
+  "flag": "https://www.countryflags.io/CI/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf9d"
+  },
+  "_ref": "107",
+  "nom": "Laos",
+  "code": "+856",
+  "flag": "https://www.countryflags.io/LA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa0"
+  },
+  "_ref": "110",
+  "nom": "Lesotho",
+  "code": "+266",
+  "flag": "https://www.countryflags.io/LS/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa1"
+  },
+  "_ref": "111",
+  "nom": "Liberia",
+  "code": "+231",
+  "flag": "https://www.countryflags.io/LR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc1"
+  },
+  "_ref": "143",
+  "nom": "New Caledonia",
+  "code": "+687",
+  "flag": "https://www.countryflags.io/NC/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc4"
+  },
+  "_ref": "146",
+  "nom": "Niger",
+  "code": "+227",
+  "flag": "https://www.countryflags.io/NE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfdc"
+  },
+  "_ref": "170",
+  "nom": "Rwanda",
+  "code": "+250",
+  "flag": "https://www.countryflags.io/RW/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff3"
+  },
+  "_ref": "193",
+  "nom": "South Georgia and the South Sandwich Islands",
+  "code": "+500",
+  "flag": "https://www.countryflags.io/GS/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe001"
+  },
+  "_ref": "207",
+  "nom": "Timor-Leste",
+  "code": "+670",
+  "flag": "https://www.countryflags.io/TL/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe002"
+  },
+  "_ref": "208",
+  "nom": "Togo",
+  "code": "+228",
+  "flag": "https://www.countryflags.io/TG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe009"
+  },
+  "_ref": "215",
+  "nom": "Turks and Caicos Islands",
+  "code": "+1649",
+  "flag": "https://www.countryflags.io/TC/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf4c"
+  },
+  "_ref": "026",
+  "nom": "Cameroon",
+  "code": "+237",
+  "flag": "https://www.countryflags.io/CM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf37"
+  },
+  "_ref": "005",
+  "nom": "Azerbaijan",
+  "code": "+994",
+  "flag": "https://www.countryflags.io/AZ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf45"
+  },
+  "_ref": "019",
+  "nom": "Brazil",
+  "code": "+55",
+  "flag": "https://www.countryflags.io/BR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf55"
+  },
+  "_ref": "035",
+  "nom": "Cocos (Keeling) Islands",
+  "code": "+61",
+  "flag": "https://www.countryflags.io/CC/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf8b"
+  },
+  "_ref": "089",
+  "nom": "Iraq",
+  "code": "+964",
+  "flag": "https://www.countryflags.io/IQ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb6"
+  },
+  "_ref": "132",
+  "nom": "Mongolia",
+  "code": "+976",
+  "flag": "https://www.countryflags.io/MN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd8"
+  },
+  "_ref": "166",
+  "nom": "Qatar",
+  "code": "+974",
+  "flag": "https://www.countryflags.io/QA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfdf"
+  },
+  "_ref": "173",
+  "nom": "Saint Kitts and Nevis",
+  "code": "+1869",
+  "flag": "https://www.countryflags.io/KN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfee"
+  },
+  "_ref": "188",
+  "nom": "Slovakia",
+  "code": "+421",
+  "flag": "https://www.countryflags.io/SK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdffd"
+  },
+  "_ref": "203",
+  "nom": "Taiwan",
+  "code": "+886",
+  "flag": "https://www.countryflags.io/TW/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe013"
+  },
+  "_ref": "225",
+  "nom": "Venezuela, Bolivarian Republic of Venezuela",
+  "code": "+58",
+  "flag": "https://www.countryflags.io/VE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf66"
+  },
+  "_ref": "052",
+  "nom": "Equatorial Guinea",
+  "code": "+240",
+  "flag": "https://www.countryflags.io/GQ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf7c"
+  },
+  "_ref": "074",
+  "nom": "Guam",
+  "code": "+1671",
+  "flag": "https://www.countryflags.io/GU/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf85"
+  },
+  "_ref": "083",
+  "nom": "Hong Kong",
+  "code": "+852",
+  "flag": "https://www.countryflags.io/HK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf86"
+  },
+  "_ref": "084",
+  "nom": "Hungary",
+  "code": "+36",
+  "flag": "https://www.countryflags.io/HU/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf8f"
+  },
+  "_ref": "093",
+  "nom": "Italy",
+  "code": "+39",
+  "flag": "https://www.countryflags.io/IT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf98"
+  },
+  "_ref": "102",
+  "nom": "Korea, Democratic People's Republic of Korea",
+  "code": "+850",
+  "flag": "https://www.countryflags.io/KP/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc0"
+  },
+  "_ref": "142",
+  "nom": "Netherlands Antilles",
+  "code": "+599",
+  "flag": "https://www.countryflags.io/AN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfcd"
+  },
+  "_ref": "155",
+  "nom": "Palau",
+  "code": "+680",
+  "flag": "https://www.countryflags.io/PW/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe4"
+  },
+  "_ref": "178",
+  "nom": "Samoa",
+  "code": "+685",
+  "flag": "https://www.countryflags.io/WS/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff0"
+  },
+  "_ref": "190",
+  "nom": "Solomon Islands",
+  "code": "+677",
+  "flag": "https://www.countryflags.io/SB/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdffc"
+  },
+  "_ref": "202",
+  "nom": "Syrian Arab Republic",
+  "code": "+963",
+  "flag": "https://www.countryflags.io/SY/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe00b"
+  },
+  "_ref": "217",
+  "nom": "Uganda",
+  "code": "+256",
+  "flag": "https://www.countryflags.io/UG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe00e"
+  },
+  "_ref": "220",
+  "nom": "United Kingdom",
+  "code": "+44",
+  "flag": "https://www.countryflags.io/GB/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe011"
+  },
+  "_ref": "223",
+  "nom": "Uzbekistan",
+  "code": "+998",
+  "flag": "https://www.countryflags.io/UZ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe012"
+  },
+  "_ref": "224",
+  "nom": "Vanuatu",
+  "code": "+678",
+  "flag": "https://www.countryflags.io/VU/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf3d"
+  },
+  "_ref": "011",
+  "nom": "Belgium",
+  "code": "+32",
+  "flag": "https://www.countryflags.io/BE/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf57"
+  },
+  "_ref": "037",
+  "nom": "Comoros",
+  "code": "+269",
+  "flag": "https://www.countryflags.io/KM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf5e"
+  },
+  "_ref": "044",
+  "nom": "Congo-Kinshasa",
+  "code": "+243",
+  "flag": "https://www.countryflags.io/CD/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf71"
+  },
+  "_ref": "063",
+  "nom": "French Polynesia",
+  "code": "+689",
+  "flag": "https://www.countryflags.io/PF/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf79"
+  },
+  "_ref": "071",
+  "nom": "Greenland",
+  "code": "+299",
+  "flag": "https://www.countryflags.io/GL/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf80"
+  },
+  "_ref": "078",
+  "nom": "Guinea-Bissau",
+  "code": "+245",
+  "flag": "https://www.countryflags.io/GW/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf94"
+  },
+  "_ref": "098",
+  "nom": "Jordan",
+  "code": "+962",
+  "flag": "https://www.countryflags.io/JO/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf9f"
+  },
+  "_ref": "109",
+  "nom": "Lebanon",
+  "code": "+961",
+  "flag": "https://www.countryflags.io/LB/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa5"
+  },
+  "_ref": "115",
+  "nom": "Luxembourg",
+  "code": "+352",
+  "flag": "https://www.countryflags.io/LU/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa9"
+  },
+  "_ref": "119",
+  "nom": "Malaysia",
+  "code": "+60",
+  "flag": "https://www.countryflags.io/MY/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc2"
+  },
+  "_ref": "144",
+  "nom": "New Zealand",
+  "code": "+64",
+  "flag": "https://www.countryflags.io/NZ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc6"
+  },
+  "_ref": "148",
+  "nom": "Niue",
+  "code": "+683",
+  "flag": "https://www.countryflags.io/NU/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfce"
+  },
+  "_ref": "156",
+  "nom": "Palestine",
+  "code": "+970",
+  "flag": "https://www.countryflags.io/PS/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd6"
+  },
+  "_ref": "164",
+  "nom": "Portugal",
+  "code": "+351",
+  "flag": "https://www.countryflags.io/PT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe5"
+  },
+  "_ref": "179",
+  "nom": "San Marino",
+  "code": "+378",
+  "flag": "https://www.countryflags.io/SM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe7"
+  },
+  "_ref": "181",
+  "nom": "Saudi Arabia",
+  "code": "+966",
+  "flag": "https://www.countryflags.io/SA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe000"
+  },
+  "_ref": "206",
+  "nom": "Thailand",
+  "code": "+66",
+  "flag": "https://www.countryflags.io/TH/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe007"
+  },
+  "_ref": "213",
+  "nom": "Turkey",
+  "code": "+90",
+  "flag": "https://www.countryflags.io/TR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf53"
+  },
+  "_ref": "033",
+  "nom": "China",
+  "code": "+86",
+  "flag": "https://www.countryflags.io/CN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf6d"
+  },
+  "_ref": "059",
+  "nom": "Fiji",
+  "code": "+679",
+  "flag": "https://www.countryflags.io/FJ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf76"
+  },
+  "_ref": "068",
+  "nom": "Ghana",
+  "code": "+233",
+  "flag": "https://www.countryflags.io/GH/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf8e"
+  },
+  "_ref": "092",
+  "nom": "Israel",
+  "code": "+972",
+  "flag": "https://www.countryflags.io/IL/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf92"
+  },
+  "_ref": "096",
+  "nom": "Japan",
+  "code": "+81",
+  "flag": "https://www.countryflags.io/JP/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfab"
+  },
+  "_ref": "121",
+  "nom": "Mali",
+  "code": "+223",
+  "flag": "https://www.countryflags.io/ML/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb1"
+  },
+  "_ref": "127",
+  "nom": "Mayotte",
+  "code": "+262",
+  "flag": "https://www.countryflags.io/YT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb3"
+  },
+  "_ref": "129",
+  "nom": "Micronesia, Federated States of Micronesia",
+  "code": "+691",
+  "flag": "https://www.countryflags.io/FM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe9"
+  },
+  "_ref": "183",
+  "nom": "Serbia",
+  "code": "+381",
+  "flag": "https://www.countryflags.io/RS/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfeb"
+  },
+  "_ref": "185",
+  "nom": "Sierra Leone",
+  "code": "+232",
+  "flag": "https://www.countryflags.io/SL/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfec"
+  },
+  "_ref": "186",
+  "nom": "Singapore",
+  "code": "+65",
+  "flag": "https://www.countryflags.io/SG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe005"
+  },
+  "_ref": "211",
+  "nom": "Trinidad and Tobago",
+  "code": "+1868",
+  "flag": "https://www.countryflags.io/TT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe01a"
+  },
+  "_ref": "232",
+  "nom": "Zimbabwe",
+  "code": "+263",
+  "flag": "https://www.countryflags.io/ZW/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf33"
+  },
+  "_ref": "001",
+  "nom": "Aruba",
+  "code": "+297",
+  "flag": "https://www.countryflags.io/AW/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf35"
+  },
+  "_ref": "003",
+  "nom": "Australia",
+  "code": "+61",
+  "flag": "https://www.countryflags.io/AU/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf4b"
+  },
+  "_ref": "025",
+  "nom": "Cambodia",
+  "code": "+855",
+  "flag": "https://www.countryflags.io/KH/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf51"
+  },
+  "_ref": "031",
+  "nom": "Chad",
+  "code": "+235",
+  "flag": "https://www.countryflags.io/TD/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf69"
+  },
+  "_ref": "055",
+  "nom": "Eswatini",
+  "code": "+268",
+  "flag": "https://www.countryflags.io/SZ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfcb"
+  },
+  "_ref": "153",
+  "nom": "Oman",
+  "code": "+968",
+  "flag": "https://www.countryflags.io/OM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd4"
+  },
+  "_ref": "162",
+  "nom": "Pitcairn",
+  "code": "+872",
+  "flag": "https://www.countryflags.io/PN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfdd"
+  },
+  "_ref": "171",
+  "nom": "Saint Barthelemy",
+  "code": "+590",
+  "flag": "https://www.countryflags.io/BL/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf43"
+  },
+  "_ref": "017",
+  "nom": "Bosnia and Herzegovina",
+  "code": "+387",
+  "flag": "https://www.countryflags.io/BA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf48"
+  },
+  "_ref": "022",
+  "nom": "Bulgaria",
+  "code": "+359",
+  "flag": "https://www.countryflags.io/BG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf5f"
+  },
+  "_ref": "045",
+  "nom": "Denmark",
+  "code": "+45",
+  "flag": "https://www.countryflags.io/DK/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf63"
+  },
+  "_ref": "049",
+  "nom": "Ecuador",
+  "code": "+593",
+  "flag": "https://www.countryflags.io/EC/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf7d"
+  },
+  "_ref": "075",
+  "nom": "Guatemala",
+  "code": "+502",
+  "flag": "https://www.countryflags.io/GT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf88"
+  },
+  "_ref": "086",
+  "nom": "India",
+  "code": "+91",
+  "flag": "https://www.countryflags.io/IN/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa7"
+  },
+  "_ref": "117",
+  "nom": "Madagascar",
+  "code": "+261",
+  "flag": "https://www.countryflags.io/MG/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfac"
+  },
+  "_ref": "122",
+  "nom": "Malta",
+  "code": "+356",
+  "flag": "https://www.countryflags.io/MT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfbf"
+  },
+  "_ref": "141",
+  "nom": "Netherlands",
+  "code": "+31",
+  "flag": "https://www.countryflags.io/NL/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfcf"
+  },
+  "_ref": "157",
+  "nom": "Panama",
+  "code": "+507",
+  "flag": "https://www.countryflags.io/PA/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfd1"
+  },
+  "_ref": "159",
+  "nom": "Paraguay",
+  "code": "+595",
+  "flag": "https://www.countryflags.io/PY/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe016"
+  },
+  "_ref": "228",
+  "nom": "Virgin Islands, U.S.",
+  "code": "+1340",
+  "flag": "https://www.countryflags.io/VI/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe019"
+  },
+  "_ref": "231",
+  "nom": "Zambia",
+  "code": "+260",
+  "flag": "https://www.countryflags.io/ZM/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf36"
+  },
+  "_ref": "004",
+  "nom": "Austria",
+  "code": "+43",
+  "flag": "https://www.countryflags.io/AT/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf39"
+  },
+  "_ref": "007",
+  "nom": "Bahrain",
+  "code": "+973",
+  "flag": "https://www.countryflags.io/BH/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf44"
+  },
+  "_ref": "018",
+  "nom": "Botswana",
+  "code": "+267",
+  "flag": "https://www.countryflags.io/BW/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdf49"
+  },
+  "_ref": "023",
+  "nom": "Burkina Faso",
+  "code": "+226",
+  "flag": "https://www.countryflags.io/BF/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfa2"
+  },
+  "_ref": "112",
+  "nom": "Libya",
+  "code": "+218",
+  "flag": "https://www.countryflags.io/LY/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfaa"
+  },
+  "_ref": "120",
+  "nom": "Maldives",
+  "code": "+960",
+  "flag": "https://www.countryflags.io/MV/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfb5"
+  },
+  "_ref": "131",
+  "nom": "Monaco",
+  "code": "+377",
+  "flag": "https://www.countryflags.io/MC/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfc9"
+  },
+  "_ref": "151",
+  "nom": "Northern Mariana Islands",
+  "code": "+1670",
+  "flag": "https://www.countryflags.io/MP/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfe3"
+  },
+  "_ref": "177",
+  "nom": "Saint Vincent and the Grenadines",
+  "code": "+1784",
+  "flag": "https://www.countryflags.io/VC/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdff8"
+  },
+  "_ref": "198",
+  "nom": "Suriname",
+  "code": "+597",
+  "flag": "https://www.countryflags.io/SR/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdffe"
+  },
+  "_ref": "204",
+  "nom": "Tajikistan",
+  "code": "+992",
+  "flag": "https://www.countryflags.io/TJ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fdfff"
+  },
+  "_ref": "205",
+  "nom": "Tanzania, United Republic of Tanzania",
+  "code": "+255",
+  "flag": "https://www.countryflags.io/TZ/flat/64.png"
+},{
+  "_id": {
+    "$oid": "62b0b62ad092d4320e5fe00f"
+  },
+  "_ref": "221",
+  "nom": "United States",
+  "code": "+1",
+  "flag": "https://www.countryflags.io/US/flat/64.png"
+}]

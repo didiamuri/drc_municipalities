@@ -1,0 +1,95 @@
+{
+    "id": "...",
+    "ref": "...",
+    "name": "",
+    "code": "...",
+    "flag": "...",
+    "states": [
+        {
+            "id": "...",
+            "ref": "...",
+            "name": "...",
+            "cities": [
+                {
+                    "id": "...",
+                    "ref": "...",
+                    "name": "...",
+                    "type": "VILLE",
+                    "municipalities": [
+                        {
+                            "id": "...",
+                            "ref": "...",
+                            "name": "...",
+                            "type": "COMMUNE",
+                            "quarters": [
+                                {
+                                    "id": "...",
+                                    "ref": "...",
+                                    "name": "...",
+                                    "type": "QUARTIER"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "territories": [
+                {
+                    "id": "...",
+                    "ref": "...",
+                    "name": "...",
+                    "type": "TERRITOIRE",
+                    "municipalities": [],
+                    "sectors": [
+                        {
+                            "id": "...",
+                            "ref": "...",
+                            "name": "...",
+                            "type": "SECTEUR",
+                            "groupings": [
+                                {
+                                    "id": "...",
+                                    "ref": "...",
+                                    "name": "...",
+                                    "type": "GROUPEMENT",
+                                    "villages": [
+                                        {
+                                            "id": "...",
+                                            "ref": "...",
+                                            "name": "...",
+                                            "type": "VILLAGE"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "chiefdoms": [
+                        {
+                            "id": "...",
+                            "ref": "...",
+                            "name": "...",
+                            "type": "CHEFFERIE",
+                            "groupings": [
+                                {
+                                    "id": "...",
+                                    "ref": "...",
+                                    "name": "...",
+                                    "type": "GROUPEMENT",
+                                    "villages": [
+                                        {
+                                            "id": "...",
+                                            "ref": "...",
+                                            "name": "...",
+                                            "type": "VILLAGE"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

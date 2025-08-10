@@ -1,0 +1,157 @@
+[{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe01e"
+  },
+  "nom": "Kinshasa",
+  "_ref": 1
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe032"
+  },
+  "nom": "Tanganyika",
+  "_ref": 21
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe021"
+  },
+  "nom": "Kwilu",
+  "_ref": 4
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  },
+  "nom": "Kongo Central",
+  "_ref": 2
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  },
+  "nom": "Nord-Kivu",
+  "_ref": 15
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe029"
+  },
+  "nom": "Bas-Uele",
+  "_ref": 12
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe028"
+  },
+  "nom": "Tshopo",
+  "_ref": 11
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe02e"
+  },
+  "nom": "Maniema",
+  "_ref": 17
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe02a"
+  },
+  "nom": "Haut-Uele",
+  "_ref": 13
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe024"
+  },
+  "nom": "Nord-Ubangi",
+  "_ref": 7
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe026"
+  },
+  "nom": "Mongala",
+  "_ref": 9
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe034"
+  },
+  "nom": "Sankuru",
+  "_ref": 23
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe031"
+  },
+  "nom": "Lualaba",
+  "_ref": 20
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe030"
+  },
+  "nom": "Haut-Lomami",
+  "_ref": 19
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  },
+  "nom": "Sud-Kivu",
+  "_ref": 16
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe036"
+  },
+  "nom": "Kasai",
+  "_ref": 25
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe020"
+  },
+  "nom": "Kwango",
+  "_ref": 3
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  },
+  "nom": "Mai-Ndombe",
+  "_ref": 5
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe02b"
+  },
+  "nom": "Ituri",
+  "_ref": 14
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe035"
+  },
+  "nom": "Kasai Oriental",
+  "_ref": 24
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  },
+  "nom": "Kasai Central",
+  "_ref": 26
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  },
+  "nom": "Equateur",
+  "_ref": 6
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe027"
+  },
+  "nom": "Tshuapa",
+  "_ref": 10
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe033"
+  },
+  "nom": "Lomami",
+  "_ref": 22
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  },
+  "nom": "Haut-Katanga",
+  "_ref": 18
+},{
+  "_id": {
+    "$oid": "62b0b6f0d092d4320e5fe025"
+  },
+  "nom": "Sud-Ubangi",
+  "_ref": 8
+}]

@@ -1,0 +1,1811 @@
+[{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe03a"
+  },
+  "_ref": 1000,
+  "nom": "KINSHASA",
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01e"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe045"
+  },
+  "_ref": 2052,
+  "nom": "KASANGULU",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe059"
+  },
+  "nom": "FESHI",
+  "_ref": 3052,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe020"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe047"
+  },
+  "_ref": 3011,
+  "nom": "BANDUNDU",
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe021"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe053"
+  },
+  "_ref": 3033,
+  "nom": "BAGATA",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe021"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe052"
+  },
+  "_ref": 3032,
+  "nom": "MASI-MANIMBA",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe021"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe050"
+  },
+  "_ref": 3028,
+  "nom": "YUMBI",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe04a"
+  },
+  "_ref": 3022,
+  "nom": "KIRI",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe03e"
+  },
+  "_ref": 2031,
+  "nom": "TSHELA",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe03d"
+  },
+  "_ref": 2024,
+  "nom": "MOANDA",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe04b"
+  },
+  "_ref": 3023,
+  "nom": "OSHWE",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe068"
+  },
+  "nom": "MANKANZA",
+  "_ref": 4026,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe07b"
+  },
+  "nom": "KISANGANI",
+  "_ref": 5011,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe028"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe07f"
+  },
+  "nom": "OPALA",
+  "_ref": 5024,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe028"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe08c"
+  },
+  "nom": "DUNGU",
+  "_ref": 5043,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02a"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a9"
+  },
+  "nom": "KINDU",
+  "_ref": 6311,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02e"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ac"
+  },
+  "nom": "PUNIA",
+  "_ref": 6323,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02e"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ae"
+  },
+  "nom": "PANGI",
+  "_ref": 6325,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02e"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c0"
+  },
+  "nom": "MALEMBA-NKULU",
+  "_ref": 7054,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe030"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c5"
+  },
+  "nom": "KABALO",
+  "_ref": 7064,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe032"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0cb"
+  },
+  "nom": "MITWABA",
+  "_ref": 7074,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d4"
+  },
+  "nom": "KATANDA",
+  "_ref": 8024,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe035"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e3"
+  },
+  "nom": "KANANGA",
+  "_ref": 9012,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe05b"
+  },
+  "nom": "KASONGO-LUNDA",
+  "_ref": 3054,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe020"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe046"
+  },
+  "_ref": 2053,
+  "nom": "KIMVULA",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe049"
+  },
+  "_ref": 3021,
+  "nom": "INONGO",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe06f"
+  },
+  "nom": "YAKOMA",
+  "_ref": 4052,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe024"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe04c"
+  },
+  "_ref": 3024,
+  "nom": "KUTU",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe075"
+  },
+  "nom": "BOENDE",
+  "_ref": 4071,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe027"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe05c"
+  },
+  "nom": "POPOKABAKA",
+  "_ref": 3055,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b8e8ff8369dd8081000a32"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe085"
+  },
+  "nom": "BONDO",
+  "_ref": 5033,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe029"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe065"
+  },
+  "nom": "INGENDE",
+  "_ref": 4023,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe098"
+  },
+  "nom": "WALIKALE",
+  "_ref": 6132,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe090"
+  },
+  "nom": "BUTA",
+  "_ref": 5047,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe029"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe09d"
+  },
+  "nom": "NYIRAGONGO",
+  "_ref": 6137,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0b2"
+  },
+  "nom": "LUBUMBASHI",
+  "_ref": 7011,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c3"
+  },
+  "nom": "MOBA",
+  "_ref": 7062,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe032"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0b9"
+  },
+  "nom": "LUBUDI",
+  "_ref": 7034,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c9"
+  },
+  "nom": "SAKANIA",
+  "_ref": 7072,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d0"
+  },
+  "nom": "KABINDA",
+  "_ref": 8020,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe033"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ca"
+  },
+  "nom": "KASENGA",
+  "_ref": 7073,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e9"
+  },
+  "nom": "DIMBELENGE",
+  "_ref": 9025,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ce"
+  },
+  "nom": "MBUJI-MAYI",
+  "_ref": 8011,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe035"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d8"
+  },
+  "nom": "KOLE",
+  "_ref": 8032,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe034"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0dc"
+  },
+  "nom": "LODJA",
+  "_ref": 8036,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe034"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe04d"
+  },
+  "_ref": 3025,
+  "nom": "MUSHIE",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe058"
+  },
+  "nom": "KENGE",
+  "_ref": 3051,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe020"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe060"
+  },
+  "nom": "GEMENA",
+  "_ref": 4016,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe025"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe066"
+  },
+  "nom": "BIKORO",
+  "_ref": 4024,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe06d"
+  },
+  "nom": "LIBENGE",
+  "_ref": 4034,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe025"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe081"
+  },
+  "nom": "YAHUMA",
+  "_ref": 5026,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe028"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe092"
+  },
+  "nom": "MAMBASA",
+  "_ref": 5052,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02b"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0b0"
+  },
+  "nom": "KABAMBARE",
+  "_ref": 6327,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02e"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0b4"
+  },
+  "nom": "LIKASI",
+  "_ref": 7013,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c1"
+  },
+  "nom": "BUKAMA",
+  "_ref": 7055,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe030"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c7"
+  },
+  "nom": "NYUNZU",
+  "_ref": 7066,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe032"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c8"
+  },
+  "nom": "KIPUSHI",
+  "_ref": 7071,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e7"
+  },
+  "nom": "KAZUMBA",
+  "_ref": 9023,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe063"
+  },
+  "nom": "BASANKUSU",
+  "_ref": 4021,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe078"
+  },
+  "nom": "IKELA",
+  "_ref": 4074,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe027"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe07a"
+  },
+  "nom": "MONKOTO",
+  "_ref": 4076,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe027"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe083"
+  },
+  "nom": "BUTA",
+  "_ref": 5031,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe029"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe08d"
+  },
+  "nom": "FARADJE",
+  "_ref": 5044,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02a"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe08e"
+  },
+  "nom": "WATSA",
+  "_ref": 5045,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02a"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe096"
+  },
+  "nom": "ISIRO",
+  "_ref": 5057,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02a"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe097"
+  },
+  "nom": "GOMA",
+  "_ref": 6131,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e0"
+  },
+  "nom": "KABINDA",
+  "_ref": 8044,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe033"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe03b"
+  },
+  "_ref": 2011,
+  "nom": "MATADI",
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe05d"
+  },
+  "nom": "MBANDAKA",
+  "_ref": 4011,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe073"
+  },
+  "nom": "BUMBA",
+  "_ref": 4062,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe026"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe076"
+  },
+  "nom": "BEFALE",
+  "_ref": 4072,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe027"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe07e"
+  },
+  "nom": "UBUNDU",
+  "_ref": 5023,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe028"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe088"
+  },
+  "nom": "POKO",
+  "_ref": 5036,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe029"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe093"
+  },
+  "nom": "DJUGU",
+  "_ref": 5053,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02b"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c4"
+  },
+  "nom": "MANONO",
+  "_ref": 7063,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe032"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0de"
+  },
+  "nom": "KAMIJI",
+  "_ref": 8042,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe033"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e4"
+  },
+  "nom": "KANANGA",
+  "_ref": 9011,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ed"
+  },
+  "nom": "MWEKA",
+  "_ref": 9034,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe036"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe080"
+  },
+  "nom": "ISANGI",
+  "_ref": 5025,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe028"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe08f"
+  },
+  "nom": "WAMBA",
+  "_ref": 5046,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02a"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0bb"
+  },
+  "nom": "SANDOA",
+  "_ref": 7042,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe031"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0cc"
+  },
+  "nom": "PWETO",
+  "_ref": 7075,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e5"
+  },
+  "nom": "DIBAYA",
+  "_ref": 9021,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe043"
+  },
+  "_ref": 2043,
+  "nom": "LUOZI",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe04e"
+  },
+  "_ref": 3026,
+  "nom": "BOLOBO",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe079"
+  },
+  "nom": "BOKUNGU",
+  "_ref": 4075,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe027"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe07d"
+  },
+  "nom": "BAFWASENDE",
+  "_ref": 5022,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe028"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe09f"
+  },
+  "nom": "BUTEMBO",
+  "_ref": 6139,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a2"
+  },
+  "nom": "FIZI",
+  "_ref": 6243,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a8"
+  },
+  "nom": "BUKAVU",
+  "_ref": 6249,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d5"
+  },
+  "nom": "TSHILENGE",
+  "_ref": 8025,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe035"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe055"
+  },
+  "_ref": 3035,
+  "nom": "GUNGU",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe021"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe095"
+  },
+  "nom": "ARU",
+  "_ref": 5055,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02b"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe099"
+  },
+  "nom": "LUBERO",
+  "_ref": 6133,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe09b"
+  },
+  "nom": "RUTSHURU",
+  "_ref": 6135,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a3"
+  },
+  "nom": "MWENGA",
+  "_ref": 6244,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a6"
+  },
+  "nom": "IDJWI",
+  "_ref": 6247,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0aa"
+  },
+  "nom": "KAILO",
+  "_ref": 6321,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02e"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0b7"
+  },
+  "nom": "KAMINA",
+  "_ref": 7027,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe030"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ba"
+  },
+  "nom": "DILOLO",
+  "_ref": 7041,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe031"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0bf"
+  },
+  "nom": "KABONGO",
+  "_ref": 7053,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe030"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c6"
+  },
+  "nom": "KONGOLO",
+  "_ref": 7065,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe032"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d2"
+  },
+  "nom": "KABEYA-KAMWANGA",
+  "_ref": 8022,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe035"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d3"
+  },
+  "nom": "LUPATAPATA",
+  "_ref": 8023,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe035"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d7"
+  },
+  "nom": "LUSAMBO",
+  "_ref": 8031,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe034"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe05e"
+  },
+  "nom": "GBADOLITE",
+  "_ref": 4012,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe024"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe05f"
+  },
+  "nom": "ZONGO",
+  "_ref": 4013,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe025"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe061"
+  },
+  "nom": "LISALA",
+  "_ref": 4017,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe026"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe062"
+  },
+  "nom": "BOENDE",
+  "_ref": 4019,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe027"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a1"
+  },
+  "nom": "UVIRA",
+  "_ref": 6242,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a4"
+  },
+  "nom": "SHABUNDA",
+  "_ref": 6245,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a7"
+  },
+  "nom": "KABARE",
+  "_ref": 6248,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ab"
+  },
+  "nom": "KIBOMBO",
+  "_ref": 6322,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02e"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0b3"
+  },
+  "nom": "LIKASI",
+  "_ref": 7013,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0b8"
+  },
+  "nom": "MUTSHATSHA",
+  "_ref": 7033,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe031"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0bc"
+  },
+  "nom": "KAPANGA",
+  "_ref": 7043,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe031"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0be"
+  },
+  "nom": "KANIAMA",
+  "_ref": 7052,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe030"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe057"
+  },
+  "nom": "KENGE",
+  "_ref": 3042,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe020"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe09c"
+  },
+  "nom": "MASISI",
+  "_ref": 6136,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe040"
+  },
+  "_ref": 2033,
+  "nom": "LUKULA",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe03c"
+  },
+  "_ref": 2012,
+  "nom": "BOMA",
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe048"
+  },
+  "_ref": 3012,
+  "nom": "KIKWIT",
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe021"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe05a"
+  },
+  "nom": "KAHEMBA",
+  "_ref": 3053,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe020"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe067"
+  },
+  "nom": "LUKOLELA",
+  "_ref": 4025,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe06e"
+  },
+  "nom": "MOBAYI-MBONGO",
+  "_ref": 4051,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe024"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe070"
+  },
+  "nom": "BUSINGA",
+  "_ref": 4053,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe024"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe072"
+  },
+  "nom": "LISALA",
+  "_ref": 4061,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe026"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe086"
+  },
+  "nom": "ANGO",
+  "_ref": 5034,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b8e9f68369dd8081000a33"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe087"
+  },
+  "nom": "BAMBESA",
+  "_ref": 5035,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe029"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe08a"
+  },
+  "nom": "RUNGU",
+  "_ref": 5041,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02a"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0da"
+  },
+  "nom": "KATAKO-KOMBE",
+  "_ref": 8034,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe034"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0df"
+  },
+  "nom": "NGANDAJIKA",
+  "_ref": 8043,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe033"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0bd"
+  },
+  "nom": "KAMINA",
+  "_ref": 7051,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe031"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d9"
+  },
+  "nom": "LOMELA",
+  "_ref": 8033,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe034"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e2"
+  },
+  "nom": "LUBAO",
+  "_ref": 8046,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe033"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e8"
+  },
+  "nom": "DEMBA",
+  "_ref": 9024,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ea"
+  },
+  "nom": "LUEBO",
+  "_ref": 9031,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe036"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe03f"
+  },
+  "_ref": 2032,
+  "nom": "SEKE-BANZA",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe056"
+  },
+  "_ref": 3039,
+  "nom": "INONGO",
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe077"
+  },
+  "nom": "DJOLU",
+  "_ref": 4073,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe027"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe07c"
+  },
+  "nom": "BANALIA",
+  "_ref": 5021,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe028"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe082"
+  },
+  "nom": "BASOKO",
+  "_ref": 5027,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe028"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe09e"
+  },
+  "nom": "BENI",
+  "_ref": 6138,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0cf"
+  },
+  "nom": "MBUJI-MAYI",
+  "_ref": 8012,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe035"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0dd"
+  },
+  "nom": "LUILU (MWENE-DITU)",
+  "_ref": 8041,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe033"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e1"
+  },
+  "nom": "MWENE-DITU",
+  "_ref": 8045,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe033"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ee"
+  },
+  "nom": "DEKESE",
+  "_ref": 9035,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe041"
+  },
+  "_ref": 2041,
+  "nom": "MBANZA-NGUNGU",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe042"
+  },
+  "_ref": 2042,
+  "nom": "SONGOLOLO",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe044"
+  },
+  "_ref": 2051,
+  "nom": "MADIMBA",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe01f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe04f"
+  },
+  "_ref": 3027,
+  "nom": "KWAMOUTH",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe022"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe054"
+  },
+  "_ref": 3034,
+  "nom": "IDIOFA",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe021"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe064"
+  },
+  "nom": "BOLOMBA",
+  "_ref": 4022,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe069"
+  },
+  "nom": "BOMONGO",
+  "_ref": 4027,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe023"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe06a"
+  },
+  "nom": "GEMENA",
+  "_ref": 4031,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe025"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe06b"
+  },
+  "nom": "BUDJALA",
+  "_ref": 4032,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe025"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe071"
+  },
+  "nom": "BOSOBOLO",
+  "_ref": 4054,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe024"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe074"
+  },
+  "nom": "BONGANDANGA",
+  "_ref": 4063,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe026"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe089"
+  },
+  "nom": "BUNIA",
+  "_ref": 5040,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02b"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe09a"
+  },
+  "nom": "BENI",
+  "_ref": 6134,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02c"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a0"
+  },
+  "nom": "WALUNGU",
+  "_ref": 6241,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0b5"
+  },
+  "nom": "KOLWEZI",
+  "_ref": 7021,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe031"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0b6"
+  },
+  "nom": "KALEMIE",
+  "_ref": 7026,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe032"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0db"
+  },
+  "nom": "LUBEFU",
+  "_ref": 8035,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe034"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe06c"
+  },
+  "nom": "KUNGU",
+  "_ref": 4033,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe021"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe08b"
+  },
+  "nom": "NIANGARA",
+  "_ref": 5042,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02a"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0a5"
+  },
+  "nom": "KALEHE",
+  "_ref": 6246,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02d"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ad"
+  },
+  "nom": "LUBUTU",
+  "_ref": 6324,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02e"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0af"
+  },
+  "nom": "KASONGO",
+  "_ref": 6326,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02e"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d6"
+  },
+  "nom": "LUSAMBO",
+  "_ref": 8029,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe034"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0eb"
+  },
+  "nom": "KAMONIA",
+  "_ref": 9032,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe036"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ec"
+  },
+  "nom": "ILEBO",
+  "_ref": 9033,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe036"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe051"
+  },
+  "_ref": 3031,
+  "nom": "BULUNGU",
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe021"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe084"
+  },
+  "nom": "AKETI",
+  "_ref": 5032,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe029"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe091"
+  },
+  "nom": "IRUMU",
+  "_ref": 5051,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02b"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe094"
+  },
+  "nom": "MAHAGI",
+  "_ref": 5054,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02b"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0c2"
+  },
+  "nom": "KALEMIE",
+  "_ref": 7061,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe032"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0cd"
+  },
+  "nom": "KAMBOVE",
+  "_ref": 7076,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe02f"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0d1"
+  },
+  "nom": "MIABI",
+  "_ref": 8021,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe035"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0e6"
+  },
+  "nom": "LUIZA",
+  "_ref": 9022,
+  "type": "TERRITOIRE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe037"
+  }
+},{
+  "_id": {
+    "$oid": "62b0db6fd092d4320e5fe0ef"
+  },
+  "nom": "TSHIKAPA",
+  "_ref": 9036,
+  "type": "VILLE",
+  "province": {
+    "$oid": "62b0b6f0d092d4320e5fe036"
+  }
+}]
